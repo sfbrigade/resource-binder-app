@@ -4,7 +4,11 @@ import SwiftUI
 struct iOSApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            ContentView()
+            iOSAppRootView()
+                .task {
+                    await iOSAppState.shared.monitorNetwork()
+                }
         }
     }
 }
