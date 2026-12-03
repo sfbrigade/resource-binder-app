@@ -1,3 +1,155 @@
 <resources>
     <string name="app_name">ResourceBinder</string>
+
+    <string name="onboarding_action_skip">Skip</string>
+    <string name="onboarding_action_next">Next</string>
+    <string name="onboarding_action_back">Back</string>
+    <string name="onboarding_action_get_started">Get started</string>
+
+    <string name="onboarding_welcome_title">Help people find the right support faster</string>
+    <string name="onboarding_welcome_description">Create care plans in minutes by capturing the situation and matching the right resources.</string>
+
+    <string name="onboarding_describe_title">Speak or type what you know</string>
+    <string name="onboarding_describe_description">Describe the client\'s situation with your voice or enter information manually. You can edit everything before sharing.</string>
+
+    <string name="onboarding_ai_title">AI helps. You decide</string>
+    <string name="onboarding_ai_description">We\'ll identify needs, detect important details, and recommend resources. You stay in control of every decision.</string>
+
+    <string name="onboarding_field_title">Built for the field</string>
+    <string name="onboarding_field_description">Work online or offline. Your plans stay on your device and sync automatically when you\'re connected.</string>
+
+    <string name="login_welcome_title">Welcome back</string>
+    <string name="login_welcome_description">Sign in using your work email. We\'ll send you a secure link to continue.</string>
+
+    <string name="login_welcome_email_label">Email Address*</string>
+    <string name="login_welcome_email_placeholder">Your email</string>
+    <string name="login_welcome_request_access">Need access? Request</string>
+    <string name="login_welcome_action_primary">Email me a sign-in link</string>
+
+    <string name="login_error_network">No internet connection. Try again.</string>
+    <string name="login_error_invalid_email">Enter a valid email.</string>
+
+    <string name="login_sending_title">Sending secure link…</string>
+    <string name="login_sending_description">This usually takes a few seconds.</string>
+
+    <string name="login_check_email_title">Check your email</string>
+    <string name="login_check_email_description">We\'ve sent a secure sign-in link to %1$s. Open it on this device to continue.</string>
+    <string name="login_check_email_resend_prompt">Didn\'t receive the email?</string>
+    <string name="login_check_email_resend_cooldown">Resend in %1$ds</string>
+    <string name="login_check_email_resend_action">Resend email</string>
+
+    <string name="login_signing_in_title">Signing you in…</string>
+    <string name="login_signing_in_description">Verifying your secure link.</string>
+
+    <string name="login_account_not_found_title">We couldn\'t find your account</string>
+    <string name="login_account_not_found_description">Make sure you\'re using your work email or request access.</string>
+    <string name="login_account_not_found_action_secondary">Try another email</string>
+    <string name="login_account_not_found_action_primary">Request access</string>
+
+    <string name="login_link_expired_title">This sign-in link expired</string>
+    <string name="login_link_expired_description">Sign-in links are only valid for a limited time to keep your account secure.</string>
+    <string name="login_link_expired_action">Send a new link</string>
+
+    <string name="login_link_already_used_title">This link has already been used</string>
+    <string name="login_link_already_used_description">Please request a new link to securely sign in to your workspace.</string>
+    <string name="login_link_already_used_action">Send new sign-in link</string>
+
+    <string name="register_title">Request access</string>
+    <string name="register_description">Enter your work email. If your organization uses Resource Binder, we\'ll send you an invitation or connect you with an administrator.</string>
+    <string name="register_name_label">Full name*</string>
+    <string name="register_name_placeholder">Enter your name</string>
+    <string name="register_email_label">Email address*</string>
+    <string name="register_email_placeholder">Your email</string>
+    <string name="register_organization_label">Organization*</string>
+    <string name="register_organization_placeholder">Enter name of your organization</string>
+    <!-- Spoken by screen readers instead of the visual label, so "*" isn't read as "star" -->
+    <string name="register_name_field_description">Full name, required</string>
+    <string name="register_email_field_description">Email address, required</string>
+    <string name="register_organization_field_description">Organization, required</string>
+    <string name="register_action_submit">Request access</string>
+
+    <string name="register_error_name">Enter correct name</string>
+    <string name="register_error_email">Enter a valid email</string>
+    <string name="register_error_organization">Enter a valid organization name</string>
+    <string name="register_error_network">We\'re having trouble connecting. Please try again in a moment.</string>
+
+    <string name="register_submitting_title">Submitting request…</string>
+    <string name="register_submitting_description">This will only take a moment.</string>
+
+    <string name="register_check_email_title">You\'re almost there</string>
+    <string name="register_check_email_description">We\'ve sent an invitation to %1$s. Open the email to activate your account.</string>
+    <string name="register_check_email_resend_prompt">Didn\'t receive the email?</string>
+    <string name="register_check_email_resend_cooldown">Resend in %1$ds</string>
+    <string name="register_check_email_resend_action">Resend email</string>
+
+    <string name="register_creating_title">Creating account…</string>
+    <string name="register_creating_description">This will only take a moment.</string>
+
+    <string name="register_welcome_title">Welcome!</string>
+    <string name="register_welcome_description">Your account is ready. You can now start creating care plans.</string>
+    <string name="register_welcome_action">Get started</string>
+
+    <string name="register_exists_title">Account already exists</string>
+    <string name="register_exists_description">An account with this email already exists. Try signing in instead.</string>
+    <string name="register_exists_action_secondary">Use a different email</string>
+    <string name="register_exists_action_primary">Go to sign in</string>
+
+    <string name="register_invitation_expired_title">Invitation expired</string>
+    <string name="register_invitation_expired_description">This invitation has expired. Request a new one and we\'ll send it to your email.</string>
+    <string name="register_invitation_expired_action">Send new invitation</string>
+
+    <string name="register_something_wrong_title">Something went wrong</string>
+    <string name="register_something_wrong_description">We\'re having trouble connecting. Please try again in a moment.</string>
+
+    <string name="home_greeting_morning">Good morning!</string>
+    <string name="home_greeting_afternoon">Good afternoon!</string>
+    <string name="home_greeting_evening">Good evening!</string>
+    <string name="home_title">Start a new care plan to help someone today.</string>
+    <string name="home_action_start">Start new care plan</string>
+    <string name="home_action_menu">Menu</string>
+    <string name="home_recent_title">Recent care plans</string>
+    <string name="home_recent_empty">You\'re ready to create your first care plan. Tap \"Start new care plan\" to begin.</string>
+    <string name="home_action_all_care_plans">All care plans</string>
+    <string name="home_status_in_progress">In progress</string>
+    <string name="home_status_sync_pending">Sync pending</string>
+    <string name="home_status_shared">Shared</string>
+
+    <string name="start_plan_step_understand">Understand client</string>
+    <string name="start_plan_step_find">Find resources</string>
+    <string name="start_plan_title">Start with what you know</string>
+    <string name="start_plan_subtitle">Use your voice to describe the client\'s situation, or choose needs manually. You can edit everything before sharing.</string>
+    <string name="start_plan_action_manual">Enter manually</string>
+    <string name="start_plan_action_voice">Start voice recording</string>
+    <string name="start_plan_action_close">Close</string>
+
+    <string name="manual_step_counter">1/3</string>
+    <string name="manual_step_title">Let\'s understand the client</string>
+    <string name="manual_title">Let\'s start with what the client needs today.</string>
+    <string name="manual_helper_select_need">Select at least one need to continue</string>
+    <string name="manual_details_title">These details help us recommend more relevant resources.</string>
+    <string name="manual_card_universal">Useful in most cases</string>
+    <string name="manual_card_additional">Additional filters</string>
+    <string name="manual_card_covered">Covered above</string>
+    <string name="manual_pill_description">%1$s: %2$s</string>
+    <string name="manual_card_count">%1$d of %2$d</string>
+    <string name="manual_action_add_detail">Add another detail</string>
+    <string name="manual_action_find">Find resources</string>
+    <string name="manual_action_close">Close</string>
+    <string name="manual_footer_no_details">No details added</string>
+    <string name="add_details_title">Add details</string>
+    <string name="add_details_apply">Apply</string>
+    <string name="add_details_close">Close</string>
+    <string name="discard_title">Discard this care plan?</string>
+    <string name="discard_body">Your selected needs and matching details will be removed from this care plan.</string>
+    <string name="discard_action_discard">Discard care plan</string>
+    <string name="discard_action_keep">Keep editing</string>
+    <string name="discard_action_save">Save and exit</string>
+    <plurals name="manual_footer_needs">
+        <item quantity="one">%d need</item>
+        <item quantity="other">%d needs selected</item>
+    </plurals>
+    <plurals name="manual_footer_details">
+        <item quantity="one">%d detail added</item>
+        <item quantity="other">%d details added</item>
+    </plurals>
 </resources>
