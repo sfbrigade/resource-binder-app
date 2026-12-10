@@ -15,7 +15,7 @@ struct AuthModalScreen: View {
             VStack {
                 Text("Text")
                 NavigationLink("Sign in") {
-                    AuthSignInScreen()
+                    AuthSignInScreen(dismiss: dismiss)
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.extraLarge)

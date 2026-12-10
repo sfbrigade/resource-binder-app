@@ -14,8 +14,8 @@ private struct OnboardingFlowTabView: View {
 }
 
 struct OnboardingFlowScreen: View {
+    @Binding var isShowingAuthModal: Bool
     @State private var selectedTab = 0
-    @State private var isShowingAuthModal = false
     var body: some View {
         NavigationStack {
             VStack {
@@ -42,9 +42,6 @@ struct OnboardingFlowScreen: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.extraLarge)
-                .fullScreenCover(isPresented: $isShowingAuthModal) {
-                    AuthModalScreen()
-                }
             }
             .toolbar {
                 if selectedTab > 0 {
@@ -72,6 +69,7 @@ struct OnboardingFlowScreen: View {
 }
 
 #Preview {
-    OnboardingFlowScreen()
+    @Previewable @State var isShowingAuthModal = false
+    OnboardingFlowScreen(isShowingAuthModal: $isShowingAuthModal)
 }
 

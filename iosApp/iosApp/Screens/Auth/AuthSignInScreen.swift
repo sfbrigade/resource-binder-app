@@ -14,7 +14,7 @@ private enum AuthSignInState: Comparable {
 private let resendInterval = 3
 
 struct AuthSignInScreen: View {
-    @Environment(\.dismiss) private var dismiss;
+    var dismiss: DismissAction?
     @State private var email: String = ""
     @State private var state: AuthSignInState = .start
     @State private var seconds: Int = resendInterval
@@ -42,6 +42,7 @@ struct AuthSignInScreen: View {
                     Text("We’ll send you a secure sign-in link.")
                     TextField("name@organization.org", text: $email)
                         .textFieldStyle(.roundedBorder)
+                        .disabled(state == .sending)
                     Button(action: { sendLink(.sending) }, label: {
                         if state == .sending {
                             HStack {
@@ -94,7 +95,7 @@ struct AuthSignInScreen: View {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("(dev sign in)") {
                         iOSAppState.shared.isLoggedIn = true
-                        dismiss()
+                        dismiss?()
                     }
                 }
             }
