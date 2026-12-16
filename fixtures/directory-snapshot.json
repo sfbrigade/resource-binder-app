@@ -1,0 +1,1174 @@
+{
+  "formatVersion": 1,
+  "version": "fixture-0001",
+  "generatedAt": "2026-12-08T18:00:00.000Z",
+  "organizations": [
+    {
+      "id": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "name": "St. Anthony's Foundation",
+      "website": "https://www.stanthonysf.org"
+    },
+    {
+      "id": "f7dcd540-04f6-460e-b51c-32cee7b92cfd",
+      "name": "GLIDE",
+      "website": "https://www.glide.org"
+    },
+    {
+      "id": "90d68359-247c-4335-965a-92eb4834e017",
+      "name": "Swords to Plowshares",
+      "website": "https://www.swords-to-plowshares.org"
+    },
+    {
+      "id": "d5fcd077-fb9c-45d6-b77b-b5d9b467aa40",
+      "name": "Larkin Street Youth Services",
+      "website": "https://www.larkinstreetyouth.org"
+    },
+    {
+      "id": "a47b4437-83f4-4398-ac8d-b5403a3d8d2d",
+      "name": "Homeless Advocacy Project",
+      "website": null
+    },
+    {
+      "id": "4e0b887e-9a3c-4bcf-bd40-031af4aca4eb",
+      "name": "Project Open Hand",
+      "website": "https://www.openhand.org"
+    }
+  ],
+  "services": [
+    {
+      "id": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "name": "Free Dining Room",
+      "description": "Free hot meals served daily to anyone in need.",
+      "url": "https://www.stanthonysf.org/dining-room",
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": "Lines form before opening",
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "name": "Free Clothing Program",
+      "description": "Free clothing distributed by appointment.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": "Sign up at the front desk",
+      "waitTime": null,
+      "requiredDocuments": [
+        "Photo ID"
+      ],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "organizationId": "f7dcd540-04f6-460e-b51c-32cee7b92cfd",
+      "name": "Food Pantry",
+      "description": "Grocery bags for individuals and families.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": "San Francisco residents",
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "organizationId": "f7dcd540-04f6-460e-b51c-32cee7b92cfd",
+      "name": "Harm Reduction Clinic",
+      "description": "Primary care and harm reduction services.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": "Free",
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "organizationId": "90d68359-247c-4335-965a-92eb4834e017",
+      "name": "Veteran Housing Services",
+      "description": "Case management and permanent housing placement for veterans.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": "Honorably or other-than-dishonorably discharged veterans",
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [
+        "DD-214",
+        "Photo ID"
+      ],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "organizationId": "90d68359-247c-4335-965a-92eb4834e017",
+      "name": "Veteran Benefits and Legal Help",
+      "description": "Help applying for VA benefits and discharge upgrades.",
+      "url": null,
+      "email": "legal@example.org",
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "organizationId": "d5fcd077-fb9c-45d6-b77b-b5d9b467aa40",
+      "name": "Youth Emergency Shelter",
+      "description": "Overnight shelter for young people.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": "Ages 18-24",
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": "Same-day intake",
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "organizationId": "d5fcd077-fb9c-45d6-b77b-b5d9b467aa40",
+      "name": "Youth Drop-In Meals",
+      "description": "Hot meals and showers for youth.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "organizationId": "a47b4437-83f4-4398-ac8d-b5403a3d8d2d",
+      "name": "Eviction Defense",
+      "description": "Free legal help for people facing eviction or homelessness.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "5fa42431-133a-48ba-818b-aadf0da1d138",
+      "organizationId": "a47b4437-83f4-4398-ac8d-b5403a3d8d2d",
+      "name": "Benefits Advocacy",
+      "description": "Help applying for SSI and General Assistance.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "organizationId": "4e0b887e-9a3c-4bcf-bd40-031af4aca4eb",
+      "name": "Meals for Seniors",
+      "description": "Home-delivered and congregate meals for seniors and people with serious illness.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": "Referral by phone",
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "organizationId": "4e0b887e-9a3c-4bcf-bd40-031af4aca4eb",
+      "name": "Mobile Grocery Distribution",
+      "description": "Weekly grocery distribution at two sites.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    },
+    {
+      "id": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "name": "Showers and Hygiene Kits",
+      "description": "Free showers and hygiene supplies.",
+      "url": null,
+      "email": null,
+      "eligibilityDescription": null,
+      "feesDescription": null,
+      "applicationProcess": null,
+      "waitTime": null,
+      "requiredDocuments": [],
+      "lastModified": "2026-08-06T12:00:00.000Z"
+    }
+  ],
+  "locations": [
+    {
+      "id": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "name": "Dining Room",
+      "latitude": 37.7826,
+      "longitude": -122.4128,
+      "transportation": "Near Civic Center BART"
+    },
+    {
+      "id": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "name": "Tenderloin Neighborhood Development Center",
+      "latitude": 37.7835,
+      "longitude": -122.414,
+      "transportation": null
+    },
+    {
+      "id": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "name": "GLIDE Memorial Church",
+      "latitude": 37.7846,
+      "longitude": -122.4133,
+      "transportation": "Powell St. BART/Muni, 0.4 mi"
+    },
+    {
+      "id": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "name": "Swords to Plowshares Main Office",
+      "latitude": 37.7766,
+      "longitude": -122.4096,
+      "transportation": null
+    },
+    {
+      "id": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "name": "Larkin Street Youth Center",
+      "latitude": 37.7829,
+      "longitude": -122.416,
+      "transportation": null
+    },
+    {
+      "id": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "name": "Homeless Advocacy Project",
+      "latitude": 37.769,
+      "longitude": -122.4192,
+      "transportation": null
+    },
+    {
+      "id": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "name": "Project Open Hand Kitchen",
+      "latitude": 37.7824,
+      "longitude": -122.4155,
+      "transportation": null
+    },
+    {
+      "id": "1a206c73-8f38-42f1-96f4-e682c3b67d17",
+      "name": "Pop-up site (location pending)",
+      "latitude": null,
+      "longitude": null,
+      "transportation": null
+    }
+  ],
+  "addresses": [
+    {
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "address1": "150 Golden Gate Ave",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94102"
+    },
+    {
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "address1": "101 Turk St",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94102"
+    },
+    {
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "address1": "330 Ellis St",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94102"
+    },
+    {
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "address1": "1060 Howard St",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94103"
+    },
+    {
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "address1": "134 Golden Gate Ave",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94102"
+    },
+    {
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "address1": "1663 Mission St",
+      "address2": "Suite 400",
+      "city": "San Francisco",
+      "postalCode": "94103"
+    },
+    {
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "address1": "730 Polk St",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94109"
+    },
+    {
+      "locationId": "1a206c73-8f38-42f1-96f4-e682c3b67d17",
+      "address1": "Address to be confirmed",
+      "address2": null,
+      "city": "San Francisco",
+      "postalCode": "94102"
+    }
+  ],
+  "serviceAtLocations": [
+    {
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850"
+    },
+    {
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b"
+    },
+    {
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3"
+    },
+    {
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3"
+    },
+    {
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841"
+    },
+    {
+      "serviceId": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841"
+    },
+    {
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a"
+    },
+    {
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a"
+    },
+    {
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e"
+    },
+    {
+      "serviceId": "5fa42431-133a-48ba-818b-aadf0da1d138",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e"
+    },
+    {
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182"
+    },
+    {
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182"
+    },
+    {
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "locationId": "1a206c73-8f38-42f1-96f4-e682c3b67d17"
+    },
+    {
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b"
+    }
+  ],
+  "phones": [
+    {
+      "id": "4796d971-dbf4-4cb1-ba0c-744605a5618d",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "number": "415-555-0101",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "987617f6-353c-4713-84a9-66825d859ad4",
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "number": "415-555-0102",
+      "extension": null,
+      "type": "voice",
+      "languages": [
+        "Spanish"
+      ]
+    },
+    {
+      "id": "ba5c7819-d4f2-4072-ac9d-c49d9bef2c52",
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "organizationId": "f7dcd540-04f6-460e-b51c-32cee7b92cfd",
+      "number": "415-555-0103",
+      "extension": null,
+      "type": "voice",
+      "languages": [
+        "Spanish",
+        "Chinese"
+      ]
+    },
+    {
+      "id": "07878e31-d1e7-4f22-93fc-f2d8a0699a3f",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "organizationId": "f7dcd540-04f6-460e-b51c-32cee7b92cfd",
+      "number": "415-555-0104",
+      "extension": "201",
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "14f8d4e7-ff8d-4e81-85e5-e8a04235d6df",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "organizationId": "90d68359-247c-4335-965a-92eb4834e017",
+      "number": "415-555-0105",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "e3e02de1-d3c2-4b9c-8bc5-da7eb07b20a3",
+      "serviceId": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "organizationId": "90d68359-247c-4335-965a-92eb4834e017",
+      "number": "415-555-0106",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "c48974e5-12d2-48cb-9c0b-4e5486a96692",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "organizationId": "d5fcd077-fb9c-45d6-b77b-b5d9b467aa40",
+      "number": "415-555-0107",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "e4a7537b-e7e4-4440-bc74-a57a5f948e51",
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "organizationId": "d5fcd077-fb9c-45d6-b77b-b5d9b467aa40",
+      "number": "415-555-0107",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "1be400e9-4b21-4fbd-ba9a-352fe992a32a",
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "organizationId": "a47b4437-83f4-4398-ac8d-b5403a3d8d2d",
+      "number": "415-555-0108",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "83953b34-f896-41a6-aabd-2c5323347557",
+      "serviceId": null,
+      "organizationId": "a47b4437-83f4-4398-ac8d-b5403a3d8d2d",
+      "number": "415-555-0109",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "a045a928-b683-4cbf-b176-451acf44a341",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "organizationId": "4e0b887e-9a3c-4bcf-bd40-031af4aca4eb",
+      "number": "415-555-0110",
+      "extension": null,
+      "type": "voice",
+      "languages": [
+        "Spanish"
+      ]
+    },
+    {
+      "id": "90905087-c111-4ec3-a75f-2e27faec82a5",
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "organizationId": "4e0b887e-9a3c-4bcf-bd40-031af4aca4eb",
+      "number": "415-555-0111",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    },
+    {
+      "id": "5eb1024b-9586-4c6f-9de7-36057ddcbd98",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "organizationId": "cc31f1bb-ccaf-4021-971f-0b2a0736cf88",
+      "number": "415-555-0102",
+      "extension": null,
+      "type": "voice",
+      "languages": []
+    }
+  ],
+  "schedules": [
+    {
+      "id": "ea57eb08-121d-42f8-8529-8c2f8348bbd6",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "MO",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "793aab54-b818-4b88-a91b-ad1a81800fa4",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "TU",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "fc431339-2f26-4685-88ae-721ab4441b69",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "WE",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "fea6db92-33ae-4a3f-a115-13fb8b1ed286",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "TH",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "a897ac3b-efb9-4585-954a-e912ccad5314",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "FR",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "8d487bfb-b4f2-45cf-8fab-16cb9627cc06",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "SA",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "e0a1bbee-103e-4b5d-a39f-a1ea4cb57832",
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "locationId": "1625ef9b-bd84-434d-9ad8-b9f4295ed850",
+      "byday": "SU",
+      "opensAt": "11:00",
+      "closesAt": "13:00",
+      "description": "Lunch",
+      "notes": null
+    },
+    {
+      "id": "b1e30e9c-c21a-4609-879e-5b2f30f456e6",
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "TU",
+      "opensAt": "09:00",
+      "closesAt": "12:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "df8170f8-7d27-446e-b762-94561828fdf8",
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "TH",
+      "opensAt": "09:00",
+      "closesAt": "12:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "c39eebfa-f8d3-4b27-b9fd-bad1743ffb8c",
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "WE",
+      "opensAt": "10:00",
+      "closesAt": "14:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "300fa296-b568-4f61-b637-84fc6789e1ad",
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "FR",
+      "opensAt": "10:00",
+      "closesAt": "14:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "cd12ffe0-c1b7-41b5-ba65-485ee4c57c8c",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "MO",
+      "opensAt": "09:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": "Walk-ins welcome"
+    },
+    {
+      "id": "f76305e5-adfe-4966-8589-e34f7c5bd917",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "TU",
+      "opensAt": "09:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": "Walk-ins welcome"
+    },
+    {
+      "id": "b7a89bba-ebbe-4634-be12-d8a36a565f4f",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "WE",
+      "opensAt": "09:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": "Walk-ins welcome"
+    },
+    {
+      "id": "49b9f4fd-415c-4124-bfea-a635b3a7ce8e",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "TH",
+      "opensAt": "09:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": "Walk-ins welcome"
+    },
+    {
+      "id": "00455a9c-beba-4a19-aac9-df7211024412",
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "locationId": "674dfcfc-05df-44b9-a868-715b04f047c3",
+      "byday": "FR",
+      "opensAt": "09:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": "Walk-ins welcome"
+    },
+    {
+      "id": "c8f28247-1485-4730-afd7-584504689ab8",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "byday": "MO",
+      "opensAt": "08:30",
+      "closesAt": "16:30",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "eef2e792-0308-4b56-bcef-a6c60ec45837",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "byday": "TU",
+      "opensAt": "08:30",
+      "closesAt": "16:30",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "54b38920-e35a-4688-865d-f6d9eba09803",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "byday": "WE",
+      "opensAt": "08:30",
+      "closesAt": "16:30",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "3f17789a-5524-42a7-a79e-9f50dc9e00f1",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "byday": "TH",
+      "opensAt": "08:30",
+      "closesAt": "16:30",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "7446c52d-7814-4677-8da1-46d2dc652e76",
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "locationId": "fc7ccaf2-c62b-4117-b6d7-e1b38ab42841",
+      "byday": "FR",
+      "opensAt": "08:30",
+      "closesAt": "16:30",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "d84a051f-2b93-44a6-8637-3aa4079d9b90",
+      "serviceId": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "locationId": null,
+      "byday": null,
+      "opensAt": null,
+      "closesAt": null,
+      "description": "Hours unknown",
+      "notes": "Call ahead"
+    },
+    {
+      "id": "64fd660e-b409-4abd-953c-3dc607494359",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "MO",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "b155bc81-6d33-427a-bb50-bc09c65a393d",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "TU",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "da045b50-161a-4359-b690-d8e5d9a31d82",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "WE",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "b6c1cd27-638b-4533-99ee-0a6929f705da",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "TH",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "f7e3669b-2359-4fa4-9789-6002e62dddf3",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "FR",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "fe57c97b-5496-4bdc-aa94-15a0e1ad21b7",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "SA",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "8db12434-b9a2-4c09-8583-b215c29314f3",
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "SU",
+      "opensAt": "18:00",
+      "closesAt": "23:59",
+      "description": "Intake",
+      "notes": null
+    },
+    {
+      "id": "c78f51f7-a81c-4fcd-b93c-7044645e7318",
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "MO",
+      "opensAt": "12:00",
+      "closesAt": "15:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "e992234c-f55b-4e63-8465-35efacb61b51",
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "WE",
+      "opensAt": "12:00",
+      "closesAt": "15:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "7ad31146-59a9-4e78-a548-3597a776d023",
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "locationId": "f58eb5a2-4169-4c1f-b605-e0620ce4941a",
+      "byday": "FR",
+      "opensAt": "12:00",
+      "closesAt": "15:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "7aab8eaf-c163-471f-80a4-9c61ebf22e2a",
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "byday": "TU",
+      "opensAt": "09:30",
+      "closesAt": "12:30",
+      "description": null,
+      "notes": "By appointment"
+    },
+    {
+      "id": "4656ac04-5708-4936-ac62-fab10dc643cf",
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "byday": "TH",
+      "opensAt": "09:30",
+      "closesAt": "12:30",
+      "description": null,
+      "notes": "By appointment"
+    },
+    {
+      "id": "3f728b76-0730-4ced-948c-f6d7a4e87da2",
+      "serviceId": "5fa42431-133a-48ba-818b-aadf0da1d138",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "byday": "MO",
+      "opensAt": "13:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "cc3f8688-3d9a-49e9-901d-d03aafb85ec1",
+      "serviceId": "5fa42431-133a-48ba-818b-aadf0da1d138",
+      "locationId": "372c578a-271c-425d-9c04-c62223e4a27e",
+      "byday": "WE",
+      "opensAt": "13:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "b7cc0aa4-94ac-4880-b815-123e8576ca60",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "MO",
+      "opensAt": "08:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "a6a8ba77-1537-4623-a4bd-35d657bb2655",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "TU",
+      "opensAt": "08:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "eb3b6b6d-8313-4e9b-a9c0-e2cd9c62b0fb",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "WE",
+      "opensAt": "08:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "47470fa9-b17d-4a4b-92d9-a524835a9c30",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "TH",
+      "opensAt": "08:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "32ad470b-2546-4518-8d50-49b84d814778",
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "FR",
+      "opensAt": "08:00",
+      "closesAt": "16:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "f509c656-3ac3-4bbc-99a0-2bbf561635c1",
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "locationId": "8fa66bcb-6961-4480-9889-594b1be93182",
+      "byday": "SA",
+      "opensAt": "09:00",
+      "closesAt": "11:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "a3b6441b-56a6-46d7-b4af-714322eeed04",
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "locationId": "1a206c73-8f38-42f1-96f4-e682c3b67d17",
+      "byday": "SA",
+      "opensAt": "12:00",
+      "closesAt": "14:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "98e12d91-b570-47c3-99bb-3453607f5511",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "MO",
+      "opensAt": "07:00",
+      "closesAt": "10:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "105d8bab-397f-4648-9e01-3fe767e143d9",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "TU",
+      "opensAt": "07:00",
+      "closesAt": "10:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "7a01a7b1-bfb9-45a1-9c48-3f866ee669bc",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "WE",
+      "opensAt": "07:00",
+      "closesAt": "10:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "a9f84cfe-3d12-4b42-af7c-e4492542ccd3",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "TH",
+      "opensAt": "07:00",
+      "closesAt": "10:00",
+      "description": null,
+      "notes": null
+    },
+    {
+      "id": "fcb274ec-6f46-48cc-8f52-8586df05cc0d",
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "locationId": "43834725-a8d5-41da-a1b1-3f3b2e71416b",
+      "byday": "FR",
+      "opensAt": "07:00",
+      "closesAt": "10:00",
+      "description": null,
+      "notes": null
+    }
+  ],
+  "taxonomyTerms": [
+    {
+      "id": "cabef82f-9fbd-482d-b6b2-6e159d0339e6",
+      "name": "Food",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "b065e9c7-2108-4b2e-9b87-4ab1e15b4b22",
+      "name": "Temporary Shelter",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "c3c6f6a4-54a7-4644-a521-de8e7b8b2280",
+      "name": "Health",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "bf80f1e9-28fd-4f94-8d2d-4c96ef4433af",
+      "name": "Legal",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "f48181a0-87f7-4af0-b538-90044949022c",
+      "name": "Housing",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "c5575a2c-361c-4ca5-952a-2f7b91ee7b27",
+      "name": "Goods",
+      "parentId": null,
+      "taxonomy": "categories"
+    },
+    {
+      "id": "e9df7c79-cc0c-41d9-a70d-497b0afc7f57",
+      "name": "Veterans",
+      "parentId": null,
+      "taxonomy": "eligibilities"
+    },
+    {
+      "id": "ca0fb610-0655-4e71-b44f-f7ee156567b4",
+      "name": "Families",
+      "parentId": null,
+      "taxonomy": "eligibilities"
+    },
+    {
+      "id": "486f27ab-f4e4-4a9d-afb8-be6b74617045",
+      "name": "Transition Aged Youth",
+      "parentId": null,
+      "taxonomy": "eligibilities"
+    },
+    {
+      "id": "85a0717b-8d47-4fca-92c6-3b57404a6d67",
+      "name": "Seniors (55+ years old)",
+      "parentId": null,
+      "taxonomy": "eligibilities"
+    },
+    {
+      "id": "2344e2d4-8ab7-4df4-9984-1944f3491768",
+      "name": "Food Pantry",
+      "parentId": "cabef82f-9fbd-482d-b6b2-6e159d0339e6",
+      "taxonomy": "categories"
+    }
+  ],
+  "serviceTerms": [
+    {
+      "serviceId": "13f8b6cb-a216-4aa7-87cb-300aa6e6a010",
+      "termId": "cabef82f-9fbd-482d-b6b2-6e159d0339e6"
+    },
+    {
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "termId": "c5575a2c-361c-4ca5-952a-2f7b91ee7b27"
+    },
+    {
+      "serviceId": "bacd3865-2af3-4009-9e1a-f2abdcb3ab19",
+      "termId": "ca0fb610-0655-4e71-b44f-f7ee156567b4"
+    },
+    {
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "termId": "2344e2d4-8ab7-4df4-9984-1944f3491768"
+    },
+    {
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "termId": "ca0fb610-0655-4e71-b44f-f7ee156567b4"
+    },
+    {
+      "serviceId": "c90153a8-9125-47a5-aca8-d884ea099cd9",
+      "termId": "85a0717b-8d47-4fca-92c6-3b57404a6d67"
+    },
+    {
+      "serviceId": "f08c0188-81fc-46d2-8453-498c2ba61cec",
+      "termId": "c3c6f6a4-54a7-4644-a521-de8e7b8b2280"
+    },
+    {
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "termId": "f48181a0-87f7-4af0-b538-90044949022c"
+    },
+    {
+      "serviceId": "1abdd641-5bd6-4984-8669-c1940bd763c3",
+      "termId": "e9df7c79-cc0c-41d9-a70d-497b0afc7f57"
+    },
+    {
+      "serviceId": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "termId": "bf80f1e9-28fd-4f94-8d2d-4c96ef4433af"
+    },
+    {
+      "serviceId": "fde923f3-77ac-4805-8d91-0afcc9c9ad94",
+      "termId": "e9df7c79-cc0c-41d9-a70d-497b0afc7f57"
+    },
+    {
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "termId": "b065e9c7-2108-4b2e-9b87-4ab1e15b4b22"
+    },
+    {
+      "serviceId": "826e61fb-d772-4bda-8c19-869962284cdc",
+      "termId": "486f27ab-f4e4-4a9d-afb8-be6b74617045"
+    },
+    {
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "termId": "cabef82f-9fbd-482d-b6b2-6e159d0339e6"
+    },
+    {
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "termId": "c3c6f6a4-54a7-4644-a521-de8e7b8b2280"
+    },
+    {
+      "serviceId": "836176f2-d68f-4e54-a78e-6f5b33b33907",
+      "termId": "486f27ab-f4e4-4a9d-afb8-be6b74617045"
+    },
+    {
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "termId": "bf80f1e9-28fd-4f94-8d2d-4c96ef4433af"
+    },
+    {
+      "serviceId": "82b451ec-3737-4bf9-963d-77c55e5ef1e2",
+      "termId": "ca0fb610-0655-4e71-b44f-f7ee156567b4"
+    },
+    {
+      "serviceId": "5fa42431-133a-48ba-818b-aadf0da1d138",
+      "termId": "bf80f1e9-28fd-4f94-8d2d-4c96ef4433af"
+    },
+    {
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "termId": "cabef82f-9fbd-482d-b6b2-6e159d0339e6"
+    },
+    {
+      "serviceId": "8ace2c1e-c9fd-41b8-99ae-96b0eed17c8b",
+      "termId": "85a0717b-8d47-4fca-92c6-3b57404a6d67"
+    },
+    {
+      "serviceId": "92a437b4-c721-4b0d-b176-a0d83ab3ac51",
+      "termId": "cabef82f-9fbd-482d-b6b2-6e159d0339e6"
+    },
+    {
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "termId": "c5575a2c-361c-4ca5-952a-2f7b91ee7b27"
+    },
+    {
+      "serviceId": "e07a000b-6043-414d-b3ba-36d901c4675b",
+      "termId": "c3c6f6a4-54a7-4644-a521-de8e7b8b2280"
+    }
+  ]
+}

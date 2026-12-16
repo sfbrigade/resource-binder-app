@@ -1,0 +1,189 @@
+CREATE TABLE organization (
+    id TEXT NOT NULL PRIMARY KEY,
+    name TEXT NOT NULL,
+    website TEXT
+);
+
+CREATE TABLE service (
+    id TEXT NOT NULL PRIMARY KEY,
+    organization_id TEXT NOT NULL,
+    name TEXT NOT NULL,
+    description TEXT,
+    url TEXT,
+    email TEXT,
+    eligibility_description TEXT,
+    fees_description TEXT,
+    application_process TEXT,
+    wait_time TEXT,
+    required_documents TEXT NOT NULL,
+    last_modified TEXT
+);
+
+CREATE TABLE location (
+    id TEXT NOT NULL PRIMARY KEY,
+    name TEXT,
+    latitude REAL,
+    longitude REAL,
+    transportation TEXT
+);
+
+CREATE TABLE address (
+    location_id TEXT NOT NULL,
+    address1 TEXT NOT NULL,
+    address2 TEXT,
+    city TEXT NOT NULL,
+    postal_code TEXT NOT NULL
+);
+
+CREATE TABLE service_at_location (
+    service_id TEXT NOT NULL,
+    location_id TEXT NOT NULL,
+    PRIMARY KEY (service_id, location_id)
+);
+
+CREATE TABLE phone (
+    id TEXT NOT NULL PRIMARY KEY,
+    service_id TEXT,
+    organization_id TEXT,
+    number TEXT NOT NULL,
+    extension TEXT,
+    type TEXT,
+    languages TEXT NOT NULL
+);
+
+CREATE TABLE schedule (
+    id TEXT NOT NULL PRIMARY KEY,
+    service_id TEXT,
+    location_id TEXT,
+    byday TEXT,
+    opens_at TEXT,
+    closes_at TEXT,
+    description TEXT,
+    notes TEXT
+);
+
+CREATE TABLE taxonomy_term (
+    id TEXT NOT NULL PRIMARY KEY,
+    name TEXT NOT NULL,
+    parent_id TEXT,
+    taxonomy TEXT NOT NULL
+);
+
+CREATE TABLE service_term (
+    service_id TEXT NOT NULL,
+    term_id TEXT NOT NULL,
+    PRIMARY KEY (service_id, term_id)
+);
+
+CREATE TABLE sync_state (
+    id INTEGER NOT NULL PRIMARY KEY CHECK (id = 1),
+    version TEXT NOT NULL,
+    generated_at TEXT NOT NULL,
+    loaded_at_epoch_ms INTEGER NOT NULL
+);
+
+CREATE INDEX service_term_term_id ON service_term(term_id);
+CREATE INDEX service_at_location_location_id ON service_at_location(location_id);
+CREATE INDEX phone_service_id ON phone(service_id);
+CREATE INDEX phone_organization_id ON phone(organization_id);
+CREATE INDEX schedule_service_id ON schedule(service_id);
+CREATE INDEX schedule_location_id ON schedule(location_id);
+CREATE INDEX address_location_id ON address(location_id);
+
+insertOrganization:
+INSERT INTO organization(id, name, website) VALUES (?, ?, ?);
+
+insertService:
+INSERT INTO service(id, organization_id, name, description, url, email, eligibility_description, fees_description, application_process, wait_time, required_documents, last_modified)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+insertLocation:
+INSERT INTO location(id, name, latitude, longitude, transportation) VALUES (?, ?, ?, ?, ?);
+
+insertAddress:
+INSERT INTO address(location_id, address1, address2, city, postal_code) VALUES (?, ?, ?, ?, ?);
+
+insertServiceAtLocation:
+INSERT INTO service_at_location(service_id, location_id) VALUES (?, ?);
+
+insertPhone:
+INSERT INTO phone(id, service_id, organization_id, number, extension, type, languages) VALUES (?, ?, ?, ?, ?, ?, ?);
+
+insertSchedule:
+INSERT INTO schedule(id, service_id, location_id, byday, opens_at, closes_at, description, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+
+insertTaxonomyTerm:
+INSERT INTO taxonomy_term(id, name, parent_id, taxonomy) VALUES (?, ?, ?, ?);
+
+insertServiceTerm:
+INSERT INTO service_term(service_id, term_id) VALUES (?, ?);
+
+deleteAllOrganization:
+DELETE FROM organization;
+
+deleteAllService:
+DELETE FROM service;
+
+deleteAllLocation:
+DELETE FROM location;
+
+deleteAllAddress:
+DELETE FROM address;
+
+deleteAllServiceAtLocation:
+DELETE FROM service_at_location;
+
+deleteAllPhone:
+DELETE FROM phone;
+
+deleteAllSchedule:
+DELETE FROM schedule;
+
+deleteAllTaxonomyTerm:
+DELETE FROM taxonomy_term;
+
+deleteAllServiceTerm:
+DELETE FROM service_term;
+
+upsertSyncState:
+INSERT OR REPLACE INTO sync_state(id, version, generated_at, loaded_at_epoch_ms) VALUES (1, ?, ?, ?);
+
+selectSyncState:
+SELECT version, generated_at, loaded_at_epoch_ms FROM sync_state WHERE id = 1;
+
+countServices:
+SELECT COUNT(*) FROM service;
+
+serviceIdsByTermIds:
+SELECT DISTINCT service_id FROM service_term WHERE term_id IN ?;
+
+servicesByIds:
+SELECT service.id, service.organization_id, organization.name AS organization_name, service.name,
+       service.description, service.url, service.email, service.eligibility_description,
+       service.fees_description, service.application_process, service.wait_time,
+       service.required_documents, service.last_modified
+FROM service
+JOIN organization ON organization.id = service.organization_id
+WHERE service.id IN ?;
+
+termIdsForServices:
+SELECT service_id, term_id FROM service_term WHERE service_id IN ?;
+
+locationsForServices:
+SELECT service_at_location.service_id, location.id AS location_id, location.name, location.latitude,
+       location.longitude, location.transportation,
+       address.address1, address.address2, address.city, address.postal_code
+FROM service_at_location
+JOIN location ON location.id = service_at_location.location_id
+LEFT JOIN address ON address.location_id = location.id
+WHERE service_at_location.service_id IN ?;
+
+phonesForServicesOrOrganizations:
+SELECT id, service_id, organization_id, number, extension, type, languages
+FROM phone
+WHERE service_id IN :serviceIds OR (service_id IS NULL AND organization_id IN :organizationIds);
+
+schedulesForServicesOrLocations:
+SELECT id, service_id, location_id, byday, opens_at, closes_at, description, notes
+FROM schedule
+WHERE service_id IN :serviceIds OR (service_id IS NULL AND location_id IN :locationIds);
