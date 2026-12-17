@@ -35,14 +35,31 @@ struct AuthSignInScreen: View {
 
     var body: some View {
         VStack {
+            Image("Placeholder")
+                .resizable()
+                .scaledToFit()
+                .containerRelativeFrame(.horizontal) { width, _ in
+                    width * 0.33 // 80% of the container's width
+                }
+                .padding(.top, 100)
+                .padding()
             Group {
                 switch state {
                 case .start, .sending:
                     Text("Sign in with your work email")
+                        .font(.title)
+                        .padding(.bottom, 4)
                     Text("We’ll send you a secure sign-in link.")
-                    TextField("name@organization.org", text: $email)
-                        .textFieldStyle(.roundedBorder)
+                        .foregroundStyle(.gray)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(6)
+                    CustomTextField("name@organization.org",
+                                    text: $email)
+                        .keyboardType(.emailAddress)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
                         .disabled(state == .sending)
+                        .padding(.vertical)
                     Button(action: { sendLink(.sending) }, label: {
                         if state == .sending {
                             HStack {
@@ -51,19 +68,29 @@ struct AuthSignInScreen: View {
                                     .controlSize(.regular)
                                 Text("Sending sign-in link...")
                             }
+                            .frame(maxWidth: .infinity)
                         } else {
                             Text("Send sign-in link")
+                                .frame(maxWidth: .infinity)
                         }
                     })
-                    .buttonStyle(.borderedProminent)
-                    .controlSize(.extraLarge)
+                    .buttonStyle(.primary)
                     .disabled(email == "" || state == .sending)
+                    Spacer()
                 case .waiting, .resending:
                     Text("Check your email")
+                        .font(.title)
+                        .padding(.bottom, 4)
                     Text("We’ve sent a secure sign-in link to \(email). Open it on this device to continue.")
+                        .foregroundStyle(.gray)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(6)
+                    Spacer()
                     Button("Change email") {
                         state = .start
                     }
+                    .tint(.black)
+                    .padding()
                     if state == .resending {
                         Button(action: {}, label: {
                             HStack {
@@ -72,19 +99,25 @@ struct AuthSignInScreen: View {
                                     .controlSize(.regular)
                                 Text("Resending sign-in link...")
                             }
+                            .frame(maxWidth: .infinity)
                         })
-                        .buttonStyle(.borderedProminent)
-                        .controlSize(.extraLarge)
+                        .buttonStyle(.primary)
                         .disabled(true)
                     } else if seconds > 0 {
-                        Button("Resend link in \(seconds)s") {}
-                            .buttonStyle(.borderedProminent)
-                            .controlSize(.extraLarge)
-                            .disabled(true)
+                        Button {} label: {
+                            Text("Resend link in \(seconds)s")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.primary)
+                        .disabled(true)
                     } else {
-                        Button("Resend link", action: { sendLink(.resending) })
-                            .buttonStyle(.borderedProminent)
-                            .controlSize(.extraLarge)
+                        Button {
+                            sendLink(.resending)
+                        } label: {
+                            Text("Resend link")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.primary)
                     }
                 }
             }
@@ -98,6 +131,7 @@ struct AuthSignInScreen: View {
                         dismiss?()
                     }
                 }
+                .hideSharedBackground()
             }
         }
     }
