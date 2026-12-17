@@ -7,9 +7,24 @@
 
 import SwiftUI
 
+private let tabs = [
+    (image: "Placeholder", text: "Short title and some description"),
+    (image: "Placeholder", text: "Short title and some description"),
+    (image: "Placeholder", text: "Short title and some description"),
+    (image: "Placeholder", text: "Short title and some description"),
+]
+
 private struct OnboardingFlowTabView: View {
+    var index: Int
     var body: some View {
-        Text("Foo")
+        VStack {
+            Image(tabs[index].image)
+                .padding()
+            Text(tabs[index].text)
+                .font(.title)
+                .padding()
+                .multilineTextAlignment(.center)
+        }
     }
 }
 
@@ -20,19 +35,19 @@ struct OnboardingFlowScreen: View {
         NavigationStack {
             VStack {
                 TabView(selection: $selectedTab) {
-                    OnboardingFlowTabView()
+                    OnboardingFlowTabView(index: 0)
                         .tag(0)
-                    OnboardingFlowTabView()
+                    OnboardingFlowTabView(index: 1)
                         .tag(1)
-                    OnboardingFlowTabView()
+                    OnboardingFlowTabView(index: 2)
                         .tag(2)
-                    OnboardingFlowTabView()
+                    OnboardingFlowTabView(index: 3)
                         .tag(3)
                 }
                 .tabViewStyle(.page)
                 .indexViewStyle(.page(backgroundDisplayMode: .always))
-                Button(selectedTab < 3 ? "Next" : "Get Started") {
-                    if selectedTab < 3 {
+                Button(selectedTab < tabs.count - 1 ? "Next" : "Get Started") {
+                    if selectedTab < tabs.count - 1 {
                         withAnimation(.easeInOut) {
                             selectedTab += 1
                         }
@@ -40,8 +55,7 @@ struct OnboardingFlowScreen: View {
                         isShowingAuthModal = true
                     }
                 }
-                .buttonStyle(.borderedProminent)
-                .controlSize(.extraLarge)
+                .buttonStyle(.primary)
             }
             .toolbar {
                 if selectedTab > 0 {
@@ -58,11 +72,12 @@ struct OnboardingFlowScreen: View {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Skip") {
                         withAnimation(.easeInOut) {
-                            selectedTab = 3
+                            selectedTab = tabs.count - 1
                         }
                     }
-                    .disabled(selectedTab == 3)
+                    .disabled(selectedTab == tabs.count - 1)
                 }
+                .hideSharedBackground()
             }
         }
     }

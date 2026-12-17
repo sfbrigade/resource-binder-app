@@ -31,6 +31,7 @@ struct AuthModalScreen: View {
                         dismiss()
                     }
                 }
+                .hideSharedBackground()
             }
         }
     }
