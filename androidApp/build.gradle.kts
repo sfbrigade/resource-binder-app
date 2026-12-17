@@ -12,6 +12,8 @@ kotlin {
 }
 dependencies {
     implementation(project(":sharedUI"))
+    implementation(project(":sharedLogic"))
+    implementation(libs.koin.core)
 
     implementation(libs.androidx.activity.compose)
     implementation(libs.compose.runtime)
@@ -59,6 +61,7 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    sourceSets["main"].assets.srcDir(rootProject.file("fixtures"))
     buildFeatures {
         compose = true
         buildConfig = true
