@@ -21,3 +21,34 @@ extension PrimitiveButtonStyle where Self == PrimaryButtonStyle {
         PrimaryButtonStyle()
     }
 }
+
+struct SecondaryButtonStyle: PrimitiveButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        Button(configuration)
+            .buttonStyle(.bordered)
+            .tint(.clear)
+            .foregroundStyle(.gray)
+            .controlSize(.extraLarge)
+            .background(
+                Capsule()
+                    .stroke(.gray, lineWidth: 1.5)
+            )
+    }
+}
+
+extension PrimitiveButtonStyle where Self == SecondaryButtonStyle {
+    static var secondary: SecondaryButtonStyle {
+        SecondaryButtonStyle()
+    }
+}
+
+#Preview {
+    VStack {
+        Button("Primary") {
+
+        }.buttonStyle(.primary)
+        Button("Secondary") {
+
+        }.buttonStyle(.secondary)
+    }
+}
